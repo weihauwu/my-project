@@ -1,4 +1,3 @@
-HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,5 +8,17 @@ HTML
 <body>
     <h1>Hello World</h1>
     <p class="byline">By John Wu</p>
+    <p>Today's date: <span id="today"></span></p>
+
+    <script>
+        const today = new Date();
+
+        document.getElementById("today").textContent =
+            today.toLocaleDateString("en-US", {
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+    </script>
 </body>
 </html>
